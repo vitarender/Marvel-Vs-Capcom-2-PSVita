@@ -1,0 +1,12 @@
+# CoreFoundation collection imports (foundation/cfcollections.c).
+
+F _CFRetain                  @ @    hle_CFRetain
+F _CFRelease                 v @    hle_CFRelease
+F _CFMakeCollectable         @ @    hle_CFMakeCollectable
+F _CFArrayGetValueAtIndex    @ @i   hle_CFArrayGetValueAtIndex
+F _CFNumberGetType           i @    hle_CFNumberGetType
+
+# CFBooleanRef variables: host words that cfc_init fills with the __NSCFBoolean singletons
+X _kCFBooleanTrue            cfc_kCFBooleanTrue
+X _kCFBooleanFalse           cfc_kCFBooleanFalse
+I cfc_init

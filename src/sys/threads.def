@@ -1,0 +1,37 @@
+# pthread and synchronization imports (sys/threads.c).
+
+F _pthread_attr_init               i  p       ios_pthread_attr_init
+F _pthread_attr_destroy            i  p       ios_pthread_attr_destroy
+F _pthread_attr_getschedparam      i  pp      ios_pthread_attr_getschedparam
+F _pthread_attr_setschedparam      i  pp      ios_pthread_attr_setschedparam
+F _pthread_attr_setinheritsched    i  pi      ios_pthread_attr_setinheritsched
+F _pthread_attr_setschedpolicy     i  pi      ios_pthread_attr_setschedpolicy
+F _pthread_attr_setstacksize       i  pL      ios_pthread_attr_setstacksize
+F _pthread_attr_setdetachstate     i  pi      ios_pthread_attr_setdetachstate
+F _pthread_create                  i  pppp    ios_pthread_create
+F _pthread_join                    i  pp      ios_pthread_join
+F _pthread_detach                  i  p       ios_pthread_detach
+F _pthread_self                    p  -       ios_pthread_self nolock
+
+F _pthread_mutex_init              i  pp      ios_pthread_mutex_init
+F _pthread_mutex_destroy           i  p       ios_pthread_mutex_destroy
+F _pthread_mutex_lock              i  p       ios_pthread_mutex_lock nolock
+F _pthread_mutex_trylock           i  p       ios_pthread_mutex_trylock nolock
+F _pthread_mutex_unlock            i  p       ios_pthread_mutex_unlock nolock
+F _pthread_cond_init               i  -       ios_zero
+F _pthread_cond_destroy            i  -       ios_zero
+F _pthread_cond_signal             i  -       ios_zero
+F _pthread_cond_wait               i  -       ios_zero
+
+F _sched_yield                     i  -       ios_sched_yield nolock
+F _usleep                          i  I       ios_usleep nolock
+F _sleep                           I  I       ios_sleep nolock
+
+# NSLock (the OpenAL controller's), on a Vita lightweight mutex
+C NSLock          NSObject
+M NSLock -init                     @ -      lock_m_init
+M NSLock -lock                     v -      lock_m_lock
+M NSLock -unlock                   v -      lock_m_unlock
+M NSLock -tryLock                  c -      lock_m_try
+M NSLock -lockBeforeDate:          c @      lock_m_before_date
+M NSLock -dealloc                  v -      lock_m_dealloc

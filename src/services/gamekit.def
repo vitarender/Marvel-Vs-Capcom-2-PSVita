@@ -1,0 +1,36 @@
+# GameKit.framework imports and methods (services/gamekit.c).
+
+C GKSession               NSObject
+C GKPeerPickerController  NSObject
+
+# ---- GKSession ----
+M GKSession -initWithSessionID:displayName:sessionMode:   @ @@i   gks_m_init
+M GKSession -delegate                                     @ -     gks_m_delegate
+M GKSession -setDelegate:                                 v @     gks_m_set_delegate
+M GKSession -setDataReceiveHandler:withContext:           v @p    gks_m_set_handler
+M GKSession -sendData:toPeers:withDataMode:error:         c @@ip  gks_m_send
+M GKSession -sendDataToAllPeers:withDataMode:error:       c @ip   gks_m_send_all
+M GKSession -disconnectFromAllPeers                       v -     gks_m_disconnect
+M GKSession -disconnectPeerFromAllPeers:                  v @     gks_m_disconnect_peer
+M GKSession -setAvailable:                                v c     gks_m_set_available
+M GKSession -isAvailable                                  c -     gks_m_available
+M GKSession -setDisconnectTimeout:                        v d     gks_m_set_timeout
+M GKSession -disconnectTimeout                            d -     gks_m_timeout
+M GKSession -peerID                                       @ -     gks_m_peer_id
+M GKSession -displayName                                  @ -     gks_m_display_name
+M GKSession -displayNameForPeer:                          @ @     gks_m_display_name_for
+M GKSession -sessionID                                    @ -     gks_m_session_id
+M GKSession -sessionMode                                  i -     gks_m_mode
+M GKSession -peersWithConnectionState:                    @ i     gks_m_peers
+M GKSession -dealloc                                      v -     gks_m_dealloc
+
+# ---- GKPeerPickerController ----
+M GKPeerPickerController -init                            @ -     gkp_m_init
+M GKPeerPickerController -delegate                        @ -     gkp_m_delegate
+M GKPeerPickerController -setDelegate:                    v @     gkp_m_set_delegate
+M GKPeerPickerController -show                            v -     gkp_m_show
+M GKPeerPickerController -dismiss                         v -     gkp_m_dismiss
+M GKPeerPickerController -isVisible                       c -     gkp_m_visible
+M GKPeerPickerController -connectionTypesMask             I -     gkp_m_mask
+M GKPeerPickerController -setConnectionTypesMask:         v I     gkp_m_set_mask
+M GKPeerPickerController -dealloc                         v -     gkp_m_dealloc

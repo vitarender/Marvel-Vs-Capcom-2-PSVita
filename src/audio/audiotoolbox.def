@@ -1,0 +1,44 @@
+# AudioToolbox.framework imports (audio/audiotoolbox.c).
+
+F _AudioComponentFindNext         p  pp      hle_AudioComponentFindNext
+F _AudioComponentInstanceNew      i  pp      hle_AudioComponentInstanceNew
+F _AudioComponentInstanceDispose  i  p       hle_AudioComponentInstanceDispose
+F _AudioUnitInitialize            i  p       hle_AudioUnitInitialize
+F _AudioUnitSetProperty           i  pIIIpI  hle_AudioUnitSetProperty
+F _AudioUnitGetProperty           i  pIIIpp  hle_AudioUnitGetProperty
+F _AudioOutputUnitStart           i  p       hle_AudioOutputUnitStart
+F _AudioOutputUnitStop            i  p       hle_AudioOutputUnitStop
+
+# ---- ExtAudioFile ----
+F _ExtAudioFileOpenURL            i  @p     hle_ExtAudioFileOpenURL
+F _ExtAudioFileDispose            i  p      hle_ExtAudioFileDispose
+F _ExtAudioFileGetProperty        i  pIpp   hle_ExtAudioFileGetProperty
+F _ExtAudioFileSetProperty        i  pIIp   hle_ExtAudioFileSetProperty
+F _ExtAudioFileSeek               i  pq     hle_ExtAudioFileSeek
+F _ExtAudioFileRead               i  ppp    hle_ExtAudioFileRead
+
+# ---- AudioSession, system sounds ----
+F _AudioSessionInitialize         i  pppp   hle_AudioSessionInitialize
+F _AudioSessionGetProperty        i  Ipp    hle_AudioSessionGetProperty
+F _AudioSessionSetProperty        i  IIp    hle_AudioSessionSetProperty
+F _AudioSessionSetActive          i  I      hle_AudioSessionSetActive
+F _AudioServicesPlaySystemSound   v  I      hle_AudioServicesPlaySystemSound
+
+# ---- AudioFileStream / AudioQueue stubs ----
+F _AudioFileStreamClose           i  -      hle_AudioFileStreamClose
+F _AudioFileStreamGetProperty     i  -      hle_AudioFileStreamGetProperty
+F _AudioFileStreamGetPropertyInfo i  -      hle_AudioFileStreamGetPropertyInfo
+F _AudioFileStreamOpen            i  -      hle_AudioFileStreamOpen
+F _AudioFileStreamParseBytes      i  -      hle_AudioFileStreamParseBytes
+F _AudioFileStreamSeek            i  -      hle_AudioFileStreamSeek
+F _AudioQueueAddPropertyListener  i  -      hle_AudioQueueAddPropertyListener
+F _AudioQueueAllocateBuffer       i  -      hle_AudioQueueAllocateBuffer
+F _AudioQueueDispose              i  -      hle_AudioQueueDispose
+F _AudioQueueEnqueueBuffer        i  -      hle_AudioQueueEnqueueBuffer
+F _AudioQueueFlush                i  -      hle_AudioQueueFlush
+F _AudioQueueGetCurrentTime       i  -      hle_AudioQueueGetCurrentTime
+F _AudioQueueNewOutput            i  -      hle_AudioQueueNewOutput
+F _AudioQueuePause                i  -      hle_AudioQueuePause
+F _AudioQueueSetProperty          i  -      hle_AudioQueueSetProperty
+F _AudioQueueStart                i  -      hle_AudioQueueStart
+F _AudioQueueStop                 i  -      hle_AudioQueueStop

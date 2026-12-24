@@ -1,0 +1,1037 @@
+# imports of MarvelCap2Us
+# bind records: 376 (bind=202 weak=4 lazy=170); distinct symbols: 223; undefined nlist symbols: 223
+# undefined in nlist but never bound: 0 
+
+== /System/Library/Frameworks/AudioToolbox.framework/AudioToolbox  (6 symbols)
+  _ExtAudioFileDispose                                         lazy       00298710
+  _ExtAudioFileGetProperty                                     lazy       00298714
+  _ExtAudioFileOpenURL                                         lazy       00298718
+  _ExtAudioFileRead                                            lazy       0029871c
+  _ExtAudioFileSeek                                            lazy       00298720
+  _ExtAudioFileSetProperty                                     lazy       00298724
+
+== /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation  (22 symbols)
+  _CFAbsoluteTimeGetCurrent                                    lazy       002986a8
+  _CFBundleCopyResourceURL                                     lazy       002986ac
+  _CFBundleGetMainBundle                                       lazy       002986b0
+  _CFRelease                                                   lazy       002986b4
+  _CFStringCreateWithCString                                   lazy       002986b8
+  _CFStringCreateWithSubstring                                 lazy       002986bc
+  _CFStringFind                                                lazy       002986c0
+  _CFStringGetLength                                           lazy       002986c4
+  _NSDefaultRunLoopMode                                        bind       0029825c
+  _OBJC_CLASS_$_NSArray                                        bind       0029a1a8
+  _OBJC_CLASS_$_NSData                                         bind       0029a1a4
+  _OBJC_CLASS_$_NSDate                                         bind       0029a170
+  _OBJC_CLASS_$_NSDictionary                                   bind       0029a15c
+  _OBJC_CLASS_$_NSLocale                                       bind       0029a178
+  _OBJC_CLASS_$_NSMutableArray                                 bind       0029a180
+  _OBJC_CLASS_$_NSObject                                       bind       0029a1f0 0029a218 0029a268 0029a2b8
+  _OBJC_CLASS_$_NSRunLoop                                      bind       0029a168
+  _OBJC_CLASS_$_NSTimer                                        bind       0029a130
+  _OBJC_CLASS_$_NSURL                                          bind       0029a150
+  _OBJC_METACLASS_$_NSObject                                   bind       0029a1d8 0029a200 0029a204 0029a228 0029a22c 0029a250 (+5 more)
+  ___CFConstantStringClassReference                            bind       002d3064 002d3074 002d3084 002d3094 002d30a4 002d30b4 (+99 more)
+  _kCFBundleVersionKey                                         bind       0029824c
+
+== /System/Library/Frameworks/CoreGraphics.framework/CoreGraphics  (18 symbols)
+  _CGAffineTransformMakeRotation                               lazy       002986c8
+  _CGAffineTransformTranslate                                  lazy       002986cc
+  _CGBitmapContextCreate                                       lazy       002986d0
+  _CGColorSpaceCreateDeviceRGB                                 lazy       002986d4
+  _CGColorSpaceRelease                                         lazy       002986d8
+  _CGContextClearRect                                          lazy       002986dc
+  _CGContextDrawImage                                          lazy       002986e0
+  _CGContextRelease                                            lazy       002986e4
+  _CGContextScaleCTM                                           lazy       002986e8
+  _CGContextTranslateCTM                                       lazy       002986ec
+  _CGDataProviderCreateWithURL                                 lazy       002986f0
+  _CGDataProviderRelease                                       lazy       002986f4
+  _CGImageCreateWithPNGDataProvider                            lazy       002986f8
+  _CGImageGetAlphaInfo                                         lazy       002986fc
+  _CGImageGetColorSpace                                        lazy       00298700
+  _CGImageGetHeight                                            lazy       00298704
+  _CGImageGetWidth                                             lazy       00298708
+  _CGImageRelease                                              lazy       0029870c
+
+== /System/Library/Frameworks/Foundation.framework/Foundation  (16 symbols)
+  _NSClassFromString                                           lazy       00298728
+  _NSFileSystemFreeSize                                        bind       00298240
+  _NSFileSystemSize                                            bind       0029823c
+  _NSHomeDirectory                                             lazy       0029872c
+  _NSLog                                                       lazy       00298730
+  _NSSearchPathForDirectoriesInDomains                         lazy       00298734
+  _OBJC_CLASS_$_NSAutoreleasePool                              bind       0029a11c
+  _OBJC_CLASS_$_NSBundle                                       bind       0029a144
+  _OBJC_CLASS_$_NSDateFormatter                                bind       0029a174
+  _OBJC_CLASS_$_NSFileHandle                                   bind       0029a148
+  _OBJC_CLASS_$_NSFileManager                                  bind       0029a17c
+  _OBJC_CLASS_$_NSLock                                         bind       0029a138
+  _OBJC_CLASS_$_NSNotificationCenter                           bind       0029a190
+  _OBJC_CLASS_$_NSNumber                                       bind       0029a160
+  _OBJC_CLASS_$_NSString                                       bind       0029a120
+  _OBJC_CLASS_$_NSThread                                       bind       0029a13c
+
+== /System/Library/Frameworks/GameKit.framework/GameKit  (2 symbols)
+  _OBJC_CLASS_$_GKPeerPickerController                         bind       0029a19c
+  _OBJC_CLASS_$_GKSession                                      bind       0029a1a0
+
+== /System/Library/Frameworks/MediaPlayer.framework/MediaPlayer  (3 symbols)
+  _MPMoviePlayerDidExitFullscreenNotification                  bind       00298228
+  _MPMoviePlayerPlaybackDidFinishNotification                  bind       00298224
+  _OBJC_CLASS_$_MPMoviePlayerController                        bind       0029a188
+
+== /System/Library/Frameworks/OpenAL.framework/OpenAL  (22 symbols)
+  _alBufferData                                                lazy       00298788
+  _alDeleteBuffers                                             lazy       0029878c
+  _alDeleteSources                                             lazy       00298790
+  _alGenBuffers                                                lazy       00298794
+  _alGenSources                                                lazy       00298798
+  _alGetError                                                  lazy       0029879c
+  _alGetSourcei                                                lazy       002987a0
+  _alSourcePause                                               lazy       002987a4
+  _alSourcePlay                                                lazy       002987a8
+  _alSourceQueueBuffers                                        lazy       002987ac
+  _alSourceStop                                                lazy       002987b0
+  _alSourceUnqueueBuffers                                      lazy       002987b4
+  _alSourcef                                                   lazy       002987b8
+  _alSourcei                                                   lazy       002987bc
+  _alcCloseDevice                                              lazy       002987c0
+  _alcCreateContext                                            lazy       002987c4
+  _alcDestroyContext                                           lazy       002987c8
+  _alcGetCurrentContext                                        lazy       002987cc
+  _alcGetError                                                 lazy       002987d0
+  _alcMakeContextCurrent                                       lazy       002987d4
+  _alcOpenDevice                                               lazy       002987d8
+  _alcSuspendContext                                           lazy       002987dc
+
+== /System/Library/Frameworks/OpenGLES.framework/OpenGLES  (45 symbols)
+  _OBJC_CLASS_$_EAGLContext                                    bind       0029a16c
+  _glAlphaFunc                                                 lazy       00298814
+  _glBindFramebufferOES                                        lazy       00298818
+  _glBindRenderbufferOES                                       lazy       0029881c
+  _glBindTexture                                               lazy       00298820
+  _glBlendFunc                                                 lazy       00298824
+  _glCheckFramebufferStatusOES                                 lazy       00298828
+  _glClear                                                     lazy       0029882c
+  _glClearColor                                                lazy       00298830
+  _glClearDepthf                                               lazy       00298834
+  _glColorMask                                                 lazy       00298838
+  _glColorPointer                                              lazy       0029883c
+  _glCompressedTexImage2D                                      lazy       00298840
+  _glDeleteFramebuffersOES                                     lazy       00298844
+  _glDeleteRenderbuffersOES                                    lazy       00298848
+  _glDeleteTextures                                            lazy       0029884c
+  _glDepthFunc                                                 lazy       00298850
+  _glDepthMask                                                 lazy       00298854
+  _glDisable                                                   lazy       00298858
+  _glDisableClientState                                        lazy       0029885c
+  _glDrawArrays                                                lazy       00298860
+  _glEnable                                                    lazy       00298864
+  _glEnableClientState                                         lazy       00298868
+  _glFogf                                                      lazy       0029886c
+  _glFogfv                                                     lazy       00298870
+  _glFramebufferRenderbufferOES                                lazy       00298874
+  _glFramebufferTexture2DOES                                   lazy       00298878
+  _glGenFramebuffersOES                                        lazy       0029887c
+  _glGenRenderbuffersOES                                       lazy       00298880
+  _glGenTextures                                               lazy       00298884
+  _glGetRenderbufferParameterivOES                             lazy       00298888
+  _glHint                                                      lazy       0029888c
+  _glLoadIdentity                                              lazy       00298890
+  _glMatrixMode                                                lazy       00298894
+  _glOrthof                                                    lazy       00298898
+  _glRenderbufferStorageOES                                    lazy       0029889c
+  _glTexCoordPointer                                           lazy       002988a0
+  _glTexEnvi                                                   lazy       002988a4
+  _glTexImage2D                                                lazy       002988a8
+  _glTexParameterf                                             lazy       002988ac
+  _glVertexPointer                                             lazy       002988b0
+  _glViewport                                                  lazy       002988b4
+  _kEAGLColorFormatRGBA8                                       bind       00298258
+  _kEAGLDrawablePropertyColorFormat                            bind       00298254
+  _kEAGLDrawablePropertyRetainedBacking                        bind       00298250
+
+== /System/Library/Frameworks/QuartzCore.framework/QuartzCore  (1 symbols)
+  _OBJC_CLASS_$_CAEAGLLayer                                    bind       0029a158
+
+== /System/Library/Frameworks/UIKit.framework/UIKit  (13 symbols)
+  _OBJC_CLASS_$_UIAlertView                                    bind       0029a124
+  _OBJC_CLASS_$_UIApplication                                  bind       0029a12c
+  _OBJC_CLASS_$_UIColor                                        bind       0029a18c
+  _OBJC_CLASS_$_UIDevice                                       bind       0029963c 002996a4 0029a154
+  _OBJC_CLASS_$_UIFont                                         bind       0029a140
+  _OBJC_CLASS_$_UIScreen                                       bind       0029a184
+  _OBJC_CLASS_$_UITextField                                    bind       0029a1c8
+  _OBJC_CLASS_$_UIView                                         bind       0029a194 0029a240 0029a290
+  _OBJC_METACLASS_$_UITextField                                bind       0029a1dc
+  _OBJC_METACLASS_$_UIView                                     bind       0029a254 0029a2a4
+  _UIApplicationMain                                           lazy       00298738
+  _UIGraphicsPopContext                                        lazy       0029873c
+  _UIGraphicsPushContext                                       lazy       00298740
+
+== /usr/lib/libobjc.A.dylib  (7 symbols)
+  __objc_empty_cache                                           bind       0029a1cc 0029a1e0 0029a1f4 0029a208 0029a21c 0029a230 (+8 more)
+  __objc_empty_vtable                                          bind       0029a1d0 0029a1e4 0029a1f8 0029a20c 0029a220 0029a234 (+8 more)
+  _objc_enumerationMutation                                    lazy       002988c8
+  _objc_msgSend                                                lazy       002988cc
+  _objc_msgSendSuper2                                          lazy       002988d0
+  _objc_msgSend_stret                                          lazy       002988d4
+  _objc_setProperty                                            lazy       002988d8
+
+== /usr/lib/libstdc++.6.dylib  (6 symbols)
+  __ZdaPv                                                      bind       00298744
+  __ZdlPv                                                      bind       00298748
+  __Znam                                                       bind       0029874c
+  __Znwm                                                       bind       00298750
+  ___cxa_guard_acquire                                         lazy       00298754
+  ___cxa_guard_release                                         lazy       00298758
+
+== /usr/lib/libSystem.B.dylib  (62 symbols)
+  ___divsi3                                                    lazy       0029875c
+  ___floatundisf                                               lazy       00298760
+  ___memcpy_chk                                                lazy       00298764
+  ___modsi3                                                    lazy       00298768
+  ___sprintf_chk                                               lazy       0029876c
+  ___strcat_chk                                                lazy       00298770
+  ___strcpy_chk                                                lazy       00298774
+  ___toupper                                                   lazy       00298778
+  ___udivsi3                                                   lazy       0029877c
+  ___umodsi3                                                   lazy       00298780
+  ___vsprintf_chk                                              lazy       00298784
+  _atan2                                                       lazy       002987e0
+  _atan2f                                                      lazy       002987e4
+  _atanf                                                       lazy       002987e8
+  _ceilf                                                       lazy       002987ec
+  _cos                                                         lazy       002987f0
+  _cosf                                                        lazy       002987f4
+  _exit                                                        lazy       002987f8
+  _fclose                                                      lazy       002987fc
+  _fflush                                                      lazy       00298800
+  _floorf                                                      lazy       00298804
+  _fopen                                                       lazy       00298808
+  _free                                                        bind,lazy  002983ac 0029880c
+  _fwrite                                                      lazy       00298810
+  _malloc                                                      lazy       002988b8
+  _memcpy                                                      lazy       002988bc
+  _memset                                                      lazy       002988c0
+  _memset_pattern16                                            lazy       002988c4
+  _pow                                                         lazy       002988dc
+  _powf                                                        lazy       002988e0
+  _printf                                                      lazy       002988e4
+  _pthread_attr_getschedparam                                  lazy       002988e8
+  _pthread_attr_init                                           lazy       002988ec
+  _pthread_attr_setinheritsched                                lazy       002988f0
+  _pthread_attr_setschedparam                                  lazy       002988f4
+  _pthread_attr_setschedpolicy                                 lazy       002988f8
+  _pthread_attr_setstacksize                                   lazy       002988fc
+  _pthread_create                                              lazy       00298900
+  _pthread_join                                                lazy       00298904
+  _pthread_mutex_destroy                                       lazy       00298908
+  _pthread_mutex_init                                          lazy       0029890c
+  _pthread_mutex_lock                                          lazy       00298910
+  _pthread_mutex_trylock                                       lazy       00298914
+  _pthread_mutex_unlock                                        lazy       00298918
+  _puts                                                        lazy       0029891c
+  _qsort                                                       lazy       00298920
+  _rand                                                        lazy       00298924
+  _roundf                                                      lazy       00298928
+  _sched_yield                                                 lazy       0029892c
+  _sin                                                         lazy       00298930
+  _sinf                                                        lazy       00298934
+  _sleep                                                       lazy       00298938
+  _srand                                                       lazy       0029893c
+  _strcpy                                                      lazy       00298940
+  _strdup                                                      lazy       00298944
+  _strlen                                                      lazy       00298948
+  _sysctl                                                      lazy       0029894c
+  _sysctlbyname                                                lazy       00298950
+  _tanf                                                        lazy       00298954
+  _time                                                        lazy       00298958
+  _usleep                                                      lazy       0029895c
+  dyld_stub_binder                                             bind       00298014
+
+== <self>  (4 symbols)
+  __ZdaPv                                                      weak       00298744
+  __ZdlPv                                                      weak       00298748
+  __Znam                                                       weak       0029874c
+  __Znwm                                                       weak       00298750
+
+== exports (export trie; address = __TEXT vmaddr + offset)
+  00001000 0 __mh_execute_header
+  002d400c 0 ___progname
+  002d4000 0 _NXArgc
+  002d4004 0 _NXArgv
+  002d4008 0 _environ
+  00002480 0 start
+
+== indirect symbol table (stub / pointer slots)
+  0024ae84 __picsymbolstub4 _CFAbsoluteTimeGetCurrent
+  0024ae94 __picsymbolstub4 _CFBundleCopyResourceURL
+  0024aea4 __picsymbolstub4 _CFBundleGetMainBundle
+  0024aeb4 __picsymbolstub4 _CFRelease
+  0024aec4 __picsymbolstub4 _CFStringCreateWithCString
+  0024aed4 __picsymbolstub4 _CFStringCreateWithSubstring
+  0024aee4 __picsymbolstub4 _CFStringFind
+  0024aef4 __picsymbolstub4 _CFStringGetLength
+  0024af04 __picsymbolstub4 _CGAffineTransformMakeRotation
+  0024af14 __picsymbolstub4 _CGAffineTransformTranslate
+  0024af24 __picsymbolstub4 _CGBitmapContextCreate
+  0024af34 __picsymbolstub4 _CGColorSpaceCreateDeviceRGB
+  0024af44 __picsymbolstub4 _CGColorSpaceRelease
+  0024af54 __picsymbolstub4 _CGContextClearRect
+  0024af64 __picsymbolstub4 _CGContextDrawImage
+  0024af74 __picsymbolstub4 _CGContextRelease
+  0024af84 __picsymbolstub4 _CGContextScaleCTM
+  0024af94 __picsymbolstub4 _CGContextTranslateCTM
+  0024afa4 __picsymbolstub4 _CGDataProviderCreateWithURL
+  0024afb4 __picsymbolstub4 _CGDataProviderRelease
+  0024afc4 __picsymbolstub4 _CGImageCreateWithPNGDataProvider
+  0024afd4 __picsymbolstub4 _CGImageGetAlphaInfo
+  0024afe4 __picsymbolstub4 _CGImageGetColorSpace
+  0024aff4 __picsymbolstub4 _CGImageGetHeight
+  0024b004 __picsymbolstub4 _CGImageGetWidth
+  0024b014 __picsymbolstub4 _CGImageRelease
+  0024b024 __picsymbolstub4 _ExtAudioFileDispose
+  0024b034 __picsymbolstub4 _ExtAudioFileGetProperty
+  0024b044 __picsymbolstub4 _ExtAudioFileOpenURL
+  0024b054 __picsymbolstub4 _ExtAudioFileRead
+  0024b064 __picsymbolstub4 _ExtAudioFileSeek
+  0024b074 __picsymbolstub4 _ExtAudioFileSetProperty
+  0024b084 __picsymbolstub4 _NSClassFromString
+  0024b094 __picsymbolstub4 _NSHomeDirectory
+  0024b0a4 __picsymbolstub4 _NSLog
+  0024b0b4 __picsymbolstub4 _NSSearchPathForDirectoriesInDomains
+  0024b0c4 __picsymbolstub4 _UIApplicationMain
+  0024b0d4 __picsymbolstub4 _UIGraphicsPopContext
+  0024b0e4 __picsymbolstub4 _UIGraphicsPushContext
+  0024b0f4 __picsymbolstub4 __ZdaPv
+  0024b104 __picsymbolstub4 __ZdlPv
+  0024b114 __picsymbolstub4 __Znam
+  0024b124 __picsymbolstub4 __Znwm
+  0024b134 __picsymbolstub4 ___cxa_guard_acquire
+  0024b144 __picsymbolstub4 ___cxa_guard_release
+  0024b154 __picsymbolstub4 ___divsi3
+  0024b164 __picsymbolstub4 ___floatundisf
+  0024b174 __picsymbolstub4 ___memcpy_chk
+  0024b184 __picsymbolstub4 ___modsi3
+  0024b194 __picsymbolstub4 ___sprintf_chk
+  0024b1a4 __picsymbolstub4 ___strcat_chk
+  0024b1b4 __picsymbolstub4 ___strcpy_chk
+  0024b1c4 __picsymbolstub4 ___toupper
+  0024b1d4 __picsymbolstub4 ___udivsi3
+  0024b1e4 __picsymbolstub4 ___umodsi3
+  0024b1f4 __picsymbolstub4 ___vsprintf_chk
+  0024b204 __picsymbolstub4 _alBufferData
+  0024b214 __picsymbolstub4 _alDeleteBuffers
+  0024b224 __picsymbolstub4 _alDeleteSources
+  0024b234 __picsymbolstub4 _alGenBuffers
+  0024b244 __picsymbolstub4 _alGenSources
+  0024b254 __picsymbolstub4 _alGetError
+  0024b264 __picsymbolstub4 _alGetSourcei
+  0024b274 __picsymbolstub4 _alSourcePause
+  0024b284 __picsymbolstub4 _alSourcePlay
+  0024b294 __picsymbolstub4 _alSourceQueueBuffers
+  0024b2a4 __picsymbolstub4 _alSourceStop
+  0024b2b4 __picsymbolstub4 _alSourceUnqueueBuffers
+  0024b2c4 __picsymbolstub4 _alSourcef
+  0024b2d4 __picsymbolstub4 _alSourcei
+  0024b2e4 __picsymbolstub4 _alcCloseDevice
+  0024b2f4 __picsymbolstub4 _alcCreateContext
+  0024b304 __picsymbolstub4 _alcDestroyContext
+  0024b314 __picsymbolstub4 _alcGetCurrentContext
+  0024b324 __picsymbolstub4 _alcGetError
+  0024b334 __picsymbolstub4 _alcMakeContextCurrent
+  0024b344 __picsymbolstub4 _alcOpenDevice
+  0024b354 __picsymbolstub4 _alcSuspendContext
+  0024b364 __picsymbolstub4 _atan2
+  0024b374 __picsymbolstub4 _atan2f
+  0024b384 __picsymbolstub4 _atanf
+  0024b394 __picsymbolstub4 _ceilf
+  0024b3a4 __picsymbolstub4 _cos
+  0024b3b4 __picsymbolstub4 _cosf
+  0024b3c4 __picsymbolstub4 _exit
+  0024b3d4 __picsymbolstub4 _fclose
+  0024b3e4 __picsymbolstub4 _fflush
+  0024b3f4 __picsymbolstub4 _floorf
+  0024b404 __picsymbolstub4 _fopen
+  0024b414 __picsymbolstub4 _free
+  0024b424 __picsymbolstub4 _fwrite
+  0024b434 __picsymbolstub4 _glAlphaFunc
+  0024b444 __picsymbolstub4 _glBindFramebufferOES
+  0024b454 __picsymbolstub4 _glBindRenderbufferOES
+  0024b464 __picsymbolstub4 _glBindTexture
+  0024b474 __picsymbolstub4 _glBlendFunc
+  0024b484 __picsymbolstub4 _glCheckFramebufferStatusOES
+  0024b494 __picsymbolstub4 _glClear
+  0024b4a4 __picsymbolstub4 _glClearColor
+  0024b4b4 __picsymbolstub4 _glClearDepthf
+  0024b4c4 __picsymbolstub4 _glColorMask
+  0024b4d4 __picsymbolstub4 _glColorPointer
+  0024b4e4 __picsymbolstub4 _glCompressedTexImage2D
+  0024b4f4 __picsymbolstub4 _glDeleteFramebuffersOES
+  0024b504 __picsymbolstub4 _glDeleteRenderbuffersOES
+  0024b514 __picsymbolstub4 _glDeleteTextures
+  0024b524 __picsymbolstub4 _glDepthFunc
+  0024b534 __picsymbolstub4 _glDepthMask
+  0024b544 __picsymbolstub4 _glDisable
+  0024b554 __picsymbolstub4 _glDisableClientState
+  0024b564 __picsymbolstub4 _glDrawArrays
+  0024b574 __picsymbolstub4 _glEnable
+  0024b584 __picsymbolstub4 _glEnableClientState
+  0024b594 __picsymbolstub4 _glFogf
+  0024b5a4 __picsymbolstub4 _glFogfv
+  0024b5b4 __picsymbolstub4 _glFramebufferRenderbufferOES
+  0024b5c4 __picsymbolstub4 _glFramebufferTexture2DOES
+  0024b5d4 __picsymbolstub4 _glGenFramebuffersOES
+  0024b5e4 __picsymbolstub4 _glGenRenderbuffersOES
+  0024b5f4 __picsymbolstub4 _glGenTextures
+  0024b604 __picsymbolstub4 _glGetRenderbufferParameterivOES
+  0024b614 __picsymbolstub4 _glHint
+  0024b624 __picsymbolstub4 _glLoadIdentity
+  0024b634 __picsymbolstub4 _glMatrixMode
+  0024b644 __picsymbolstub4 _glOrthof
+  0024b654 __picsymbolstub4 _glRenderbufferStorageOES
+  0024b664 __picsymbolstub4 _glTexCoordPointer
+  0024b674 __picsymbolstub4 _glTexEnvi
+  0024b684 __picsymbolstub4 _glTexImage2D
+  0024b694 __picsymbolstub4 _glTexParameterf
+  0024b6a4 __picsymbolstub4 _glVertexPointer
+  0024b6b4 __picsymbolstub4 _glViewport
+  0024b6c4 __picsymbolstub4 _malloc
+  0024b6d4 __picsymbolstub4 _memcpy
+  0024b6e4 __picsymbolstub4 _memset
+  0024b6f4 __picsymbolstub4 _memset_pattern16
+  0024b704 __picsymbolstub4 _objc_enumerationMutation
+  0024b714 __picsymbolstub4 _objc_msgSend
+  0024b724 __picsymbolstub4 _objc_msgSendSuper2
+  0024b734 __picsymbolstub4 _objc_msgSend_stret
+  0024b744 __picsymbolstub4 _objc_setProperty
+  0024b754 __picsymbolstub4 _pow
+  0024b764 __picsymbolstub4 _powf
+  0024b774 __picsymbolstub4 _printf
+  0024b784 __picsymbolstub4 _pthread_attr_getschedparam
+  0024b794 __picsymbolstub4 _pthread_attr_init
+  0024b7a4 __picsymbolstub4 _pthread_attr_setinheritsched
+  0024b7b4 __picsymbolstub4 _pthread_attr_setschedparam
+  0024b7c4 __picsymbolstub4 _pthread_attr_setschedpolicy
+  0024b7d4 __picsymbolstub4 _pthread_attr_setstacksize
+  0024b7e4 __picsymbolstub4 _pthread_create
+  0024b7f4 __picsymbolstub4 _pthread_join
+  0024b804 __picsymbolstub4 _pthread_mutex_destroy
+  0024b814 __picsymbolstub4 _pthread_mutex_init
+  0024b824 __picsymbolstub4 _pthread_mutex_lock
+  0024b834 __picsymbolstub4 _pthread_mutex_trylock
+  0024b844 __picsymbolstub4 _pthread_mutex_unlock
+  0024b854 __picsymbolstub4 _puts
+  0024b864 __picsymbolstub4 _qsort
+  0024b874 __picsymbolstub4 _rand
+  0024b884 __picsymbolstub4 _roundf
+  0024b894 __picsymbolstub4 _sched_yield
+  0024b8a4 __picsymbolstub4 _sin
+  0024b8b4 __picsymbolstub4 _sinf
+  0024b8c4 __picsymbolstub4 _sleep
+  0024b8d4 __picsymbolstub4 _srand
+  0024b8e4 __picsymbolstub4 _strcpy
+  0024b8f4 __picsymbolstub4 _strdup
+  0024b904 __picsymbolstub4 _strlen
+  0024b914 __picsymbolstub4 _sysctl
+  0024b924 __picsymbolstub4 _sysctlbyname
+  0024b934 __picsymbolstub4 _tanf
+  0024b944 __picsymbolstub4 _time
+  0024b954 __picsymbolstub4 _usleep
+  00298014 __nl_symbol_ptr  dyld_stub_binder
+  00298018 __nl_symbol_ptr  <LOCAL/ABS 0x40000000>
+  0029801c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298020 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298024 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298028 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029802c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298030 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298034 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298038 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029803c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298040 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298044 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298048 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029804c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298050 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298054 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298058 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029805c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298060 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298064 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298068 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029806c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298070 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298074 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298078 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029807c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298080 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298084 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298088 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029808c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298090 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298094 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298098 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029809c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980a0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980a4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980a8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980ac __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980b0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980b4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980b8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980bc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980c0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980c4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980c8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980cc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980d0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980d4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980d8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980dc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980e0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980e4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980e8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980ec __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980f0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980f4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980f8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002980fc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298100 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298104 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298108 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029810c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298110 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298114 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298118 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029811c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298120 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298124 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298128 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029812c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298130 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298134 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298138 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029813c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298140 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298144 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298148 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029814c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298150 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298154 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298158 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029815c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298160 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298164 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298168 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029816c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298170 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298174 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298178 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029817c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298180 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298184 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298188 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029818c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298190 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298194 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298198 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029819c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981a0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981a4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981a8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981ac __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981b0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981b4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981b8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981bc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981c0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981c4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981c8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981cc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981d0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981d4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981d8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981dc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981e0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981e4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981e8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981ec __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981f0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981f4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981f8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002981fc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298200 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298204 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298208 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029820c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298210 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298214 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298218 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029821c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298220 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298224 __nl_symbol_ptr  _MPMoviePlayerPlaybackDidFinishNotification
+  00298228 __nl_symbol_ptr  _MPMoviePlayerDidExitFullscreenNotification
+  0029822c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298230 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298234 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298238 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029823c __nl_symbol_ptr  _NSFileSystemSize
+  00298240 __nl_symbol_ptr  _NSFileSystemFreeSize
+  00298244 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298248 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029824c __nl_symbol_ptr  _kCFBundleVersionKey
+  00298250 __nl_symbol_ptr  _kEAGLDrawablePropertyRetainedBacking
+  00298254 __nl_symbol_ptr  _kEAGLDrawablePropertyColorFormat
+  00298258 __nl_symbol_ptr  _kEAGLColorFormatRGBA8
+  0029825c __nl_symbol_ptr  _NSDefaultRunLoopMode
+  00298260 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298264 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298268 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029826c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298270 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298274 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298278 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029827c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298280 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298284 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298288 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029828c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298290 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298294 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298298 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029829c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982a0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982a4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982a8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982ac __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982b0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982b4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982b8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982bc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982c0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982c4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982c8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982cc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982d0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982d4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982d8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982dc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982e0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982e4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982e8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982ec __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982f0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982f4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982f8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002982fc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298300 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298304 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298308 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029830c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298310 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298314 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298318 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029831c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298320 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298324 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298328 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029832c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298330 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298334 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298338 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029833c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298340 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298344 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298348 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029834c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298350 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298354 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298358 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029835c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298360 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298364 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298368 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029836c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298370 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298374 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298378 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029837c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298380 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298384 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298388 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029838c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298390 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298394 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298398 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029839c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983a0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983a4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983a8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983ac __nl_symbol_ptr  _free
+  002983b0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983b4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983b8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983bc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983c0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983c4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983c8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983cc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983d0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983d4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983d8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983dc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983e0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983e4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983e8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983ec __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983f0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983f4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983f8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002983fc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298400 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298404 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298408 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029840c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298410 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298414 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298418 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029841c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298420 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298424 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298428 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029842c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298430 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298434 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298438 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029843c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298440 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298444 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298448 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029844c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298450 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298454 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298458 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029845c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298460 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298464 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298468 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029846c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298470 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298474 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298478 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029847c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298480 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298484 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298488 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029848c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298490 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298494 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298498 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029849c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984a0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984a4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984a8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984ac __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984b0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984b4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984b8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984bc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984c0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984c4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984c8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984cc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984d0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984d4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984d8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984dc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984e0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984e4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984e8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984ec __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984f0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984f4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984f8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002984fc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298500 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298504 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298508 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029850c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298510 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298514 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298518 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029851c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298520 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298524 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298528 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029852c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298530 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298534 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298538 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029853c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298540 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298544 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298548 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029854c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298550 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298554 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298558 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029855c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298560 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298564 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298568 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029856c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298570 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298574 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298578 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029857c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298580 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298584 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298588 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029858c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298590 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298594 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298598 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029859c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985a0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985a4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985a8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985ac __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985b0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985b4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985b8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985bc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985c0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985c4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985c8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985cc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985d0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985d4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985d8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985dc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985e0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985e4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985e8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985ec __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985f0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985f4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985f8 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002985fc __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298600 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298604 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298608 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029860c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298610 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298614 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298618 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029861c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298620 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298624 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298628 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029862c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298630 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298634 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298638 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029863c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298640 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298644 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298648 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029864c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298650 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298654 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298658 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029865c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298660 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298664 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298668 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029866c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298670 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298674 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298678 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029867c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298680 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298684 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298688 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029868c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298690 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298694 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  00298698 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  0029869c __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002986a0 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002986a4 __nl_symbol_ptr  <LOCAL/ABS 0x80000000>
+  002986a8 __la_symbol_ptr  _CFAbsoluteTimeGetCurrent
+  002986ac __la_symbol_ptr  _CFBundleCopyResourceURL
+  002986b0 __la_symbol_ptr  _CFBundleGetMainBundle
+  002986b4 __la_symbol_ptr  _CFRelease
+  002986b8 __la_symbol_ptr  _CFStringCreateWithCString
+  002986bc __la_symbol_ptr  _CFStringCreateWithSubstring
+  002986c0 __la_symbol_ptr  _CFStringFind
+  002986c4 __la_symbol_ptr  _CFStringGetLength
+  002986c8 __la_symbol_ptr  _CGAffineTransformMakeRotation
+  002986cc __la_symbol_ptr  _CGAffineTransformTranslate
+  002986d0 __la_symbol_ptr  _CGBitmapContextCreate
+  002986d4 __la_symbol_ptr  _CGColorSpaceCreateDeviceRGB
+  002986d8 __la_symbol_ptr  _CGColorSpaceRelease
+  002986dc __la_symbol_ptr  _CGContextClearRect
+  002986e0 __la_symbol_ptr  _CGContextDrawImage
+  002986e4 __la_symbol_ptr  _CGContextRelease
+  002986e8 __la_symbol_ptr  _CGContextScaleCTM
+  002986ec __la_symbol_ptr  _CGContextTranslateCTM
+  002986f0 __la_symbol_ptr  _CGDataProviderCreateWithURL
+  002986f4 __la_symbol_ptr  _CGDataProviderRelease
+  002986f8 __la_symbol_ptr  _CGImageCreateWithPNGDataProvider
+  002986fc __la_symbol_ptr  _CGImageGetAlphaInfo
+  00298700 __la_symbol_ptr  _CGImageGetColorSpace
+  00298704 __la_symbol_ptr  _CGImageGetHeight
+  00298708 __la_symbol_ptr  _CGImageGetWidth
+  0029870c __la_symbol_ptr  _CGImageRelease
+  00298710 __la_symbol_ptr  _ExtAudioFileDispose
+  00298714 __la_symbol_ptr  _ExtAudioFileGetProperty
+  00298718 __la_symbol_ptr  _ExtAudioFileOpenURL
+  0029871c __la_symbol_ptr  _ExtAudioFileRead
+  00298720 __la_symbol_ptr  _ExtAudioFileSeek
+  00298724 __la_symbol_ptr  _ExtAudioFileSetProperty
+  00298728 __la_symbol_ptr  _NSClassFromString
+  0029872c __la_symbol_ptr  _NSHomeDirectory
+  00298730 __la_symbol_ptr  _NSLog
+  00298734 __la_symbol_ptr  _NSSearchPathForDirectoriesInDomains
+  00298738 __la_symbol_ptr  _UIApplicationMain
+  0029873c __la_symbol_ptr  _UIGraphicsPopContext
+  00298740 __la_symbol_ptr  _UIGraphicsPushContext
+  00298744 __la_symbol_ptr  __ZdaPv
+  00298748 __la_symbol_ptr  __ZdlPv
+  0029874c __la_symbol_ptr  __Znam
+  00298750 __la_symbol_ptr  __Znwm
+  00298754 __la_symbol_ptr  ___cxa_guard_acquire
+  00298758 __la_symbol_ptr  ___cxa_guard_release
+  0029875c __la_symbol_ptr  ___divsi3
+  00298760 __la_symbol_ptr  ___floatundisf
+  00298764 __la_symbol_ptr  ___memcpy_chk
+  00298768 __la_symbol_ptr  ___modsi3
+  0029876c __la_symbol_ptr  ___sprintf_chk
+  00298770 __la_symbol_ptr  ___strcat_chk
+  00298774 __la_symbol_ptr  ___strcpy_chk
+  00298778 __la_symbol_ptr  ___toupper
+  0029877c __la_symbol_ptr  ___udivsi3
+  00298780 __la_symbol_ptr  ___umodsi3
+  00298784 __la_symbol_ptr  ___vsprintf_chk
+  00298788 __la_symbol_ptr  _alBufferData
+  0029878c __la_symbol_ptr  _alDeleteBuffers
+  00298790 __la_symbol_ptr  _alDeleteSources
+  00298794 __la_symbol_ptr  _alGenBuffers
+  00298798 __la_symbol_ptr  _alGenSources
+  0029879c __la_symbol_ptr  _alGetError
+  002987a0 __la_symbol_ptr  _alGetSourcei
+  002987a4 __la_symbol_ptr  _alSourcePause
+  002987a8 __la_symbol_ptr  _alSourcePlay
+  002987ac __la_symbol_ptr  _alSourceQueueBuffers
+  002987b0 __la_symbol_ptr  _alSourceStop
+  002987b4 __la_symbol_ptr  _alSourceUnqueueBuffers
+  002987b8 __la_symbol_ptr  _alSourcef
+  002987bc __la_symbol_ptr  _alSourcei
+  002987c0 __la_symbol_ptr  _alcCloseDevice
+  002987c4 __la_symbol_ptr  _alcCreateContext
+  002987c8 __la_symbol_ptr  _alcDestroyContext
+  002987cc __la_symbol_ptr  _alcGetCurrentContext
+  002987d0 __la_symbol_ptr  _alcGetError
+  002987d4 __la_symbol_ptr  _alcMakeContextCurrent
+  002987d8 __la_symbol_ptr  _alcOpenDevice
+  002987dc __la_symbol_ptr  _alcSuspendContext
+  002987e0 __la_symbol_ptr  _atan2
+  002987e4 __la_symbol_ptr  _atan2f
+  002987e8 __la_symbol_ptr  _atanf
+  002987ec __la_symbol_ptr  _ceilf
+  002987f0 __la_symbol_ptr  _cos
+  002987f4 __la_symbol_ptr  _cosf
+  002987f8 __la_symbol_ptr  _exit
+  002987fc __la_symbol_ptr  _fclose
+  00298800 __la_symbol_ptr  _fflush
+  00298804 __la_symbol_ptr  _floorf
+  00298808 __la_symbol_ptr  _fopen
+  0029880c __la_symbol_ptr  _free
+  00298810 __la_symbol_ptr  _fwrite
+  00298814 __la_symbol_ptr  _glAlphaFunc
+  00298818 __la_symbol_ptr  _glBindFramebufferOES
+  0029881c __la_symbol_ptr  _glBindRenderbufferOES
+  00298820 __la_symbol_ptr  _glBindTexture
+  00298824 __la_symbol_ptr  _glBlendFunc
+  00298828 __la_symbol_ptr  _glCheckFramebufferStatusOES
+  0029882c __la_symbol_ptr  _glClear
+  00298830 __la_symbol_ptr  _glClearColor
+  00298834 __la_symbol_ptr  _glClearDepthf
+  00298838 __la_symbol_ptr  _glColorMask
+  0029883c __la_symbol_ptr  _glColorPointer
+  00298840 __la_symbol_ptr  _glCompressedTexImage2D
+  00298844 __la_symbol_ptr  _glDeleteFramebuffersOES
+  00298848 __la_symbol_ptr  _glDeleteRenderbuffersOES
+  0029884c __la_symbol_ptr  _glDeleteTextures
+  00298850 __la_symbol_ptr  _glDepthFunc
+  00298854 __la_symbol_ptr  _glDepthMask
+  00298858 __la_symbol_ptr  _glDisable
+  0029885c __la_symbol_ptr  _glDisableClientState
+  00298860 __la_symbol_ptr  _glDrawArrays
+  00298864 __la_symbol_ptr  _glEnable
+  00298868 __la_symbol_ptr  _glEnableClientState
+  0029886c __la_symbol_ptr  _glFogf
+  00298870 __la_symbol_ptr  _glFogfv
+  00298874 __la_symbol_ptr  _glFramebufferRenderbufferOES
+  00298878 __la_symbol_ptr  _glFramebufferTexture2DOES
+  0029887c __la_symbol_ptr  _glGenFramebuffersOES
+  00298880 __la_symbol_ptr  _glGenRenderbuffersOES
+  00298884 __la_symbol_ptr  _glGenTextures
+  00298888 __la_symbol_ptr  _glGetRenderbufferParameterivOES
+  0029888c __la_symbol_ptr  _glHint
+  00298890 __la_symbol_ptr  _glLoadIdentity
+  00298894 __la_symbol_ptr  _glMatrixMode
+  00298898 __la_symbol_ptr  _glOrthof
+  0029889c __la_symbol_ptr  _glRenderbufferStorageOES
+  002988a0 __la_symbol_ptr  _glTexCoordPointer
+  002988a4 __la_symbol_ptr  _glTexEnvi
+  002988a8 __la_symbol_ptr  _glTexImage2D
+  002988ac __la_symbol_ptr  _glTexParameterf
+  002988b0 __la_symbol_ptr  _glVertexPointer
+  002988b4 __la_symbol_ptr  _glViewport
+  002988b8 __la_symbol_ptr  _malloc
+  002988bc __la_symbol_ptr  _memcpy
+  002988c0 __la_symbol_ptr  _memset
+  002988c4 __la_symbol_ptr  _memset_pattern16
+  002988c8 __la_symbol_ptr  _objc_enumerationMutation
+  002988cc __la_symbol_ptr  _objc_msgSend
+  002988d0 __la_symbol_ptr  _objc_msgSendSuper2
+  002988d4 __la_symbol_ptr  _objc_msgSend_stret
+  002988d8 __la_symbol_ptr  _objc_setProperty
+  002988dc __la_symbol_ptr  _pow
+  002988e0 __la_symbol_ptr  _powf
+  002988e4 __la_symbol_ptr  _printf
+  002988e8 __la_symbol_ptr  _pthread_attr_getschedparam
+  002988ec __la_symbol_ptr  _pthread_attr_init
+  002988f0 __la_symbol_ptr  _pthread_attr_setinheritsched
+  002988f4 __la_symbol_ptr  _pthread_attr_setschedparam
+  002988f8 __la_symbol_ptr  _pthread_attr_setschedpolicy
+  002988fc __la_symbol_ptr  _pthread_attr_setstacksize
+  00298900 __la_symbol_ptr  _pthread_create
+  00298904 __la_symbol_ptr  _pthread_join
+  00298908 __la_symbol_ptr  _pthread_mutex_destroy
+  0029890c __la_symbol_ptr  _pthread_mutex_init
+  00298910 __la_symbol_ptr  _pthread_mutex_lock
+  00298914 __la_symbol_ptr  _pthread_mutex_trylock
+  00298918 __la_symbol_ptr  _pthread_mutex_unlock
+  0029891c __la_symbol_ptr  _puts
+  00298920 __la_symbol_ptr  _qsort
+  00298924 __la_symbol_ptr  _rand
+  00298928 __la_symbol_ptr  _roundf
+  0029892c __la_symbol_ptr  _sched_yield
+  00298930 __la_symbol_ptr  _sin
+  00298934 __la_symbol_ptr  _sinf
+  00298938 __la_symbol_ptr  _sleep
+  0029893c __la_symbol_ptr  _srand
+  00298940 __la_symbol_ptr  _strcpy
+  00298944 __la_symbol_ptr  _strdup
+  00298948 __la_symbol_ptr  _strlen
+  0029894c __la_symbol_ptr  _sysctl
+  00298950 __la_symbol_ptr  _sysctlbyname
+  00298954 __la_symbol_ptr  _tanf
+  00298958 __la_symbol_ptr  _time
+  0029895c __la_symbol_ptr  _usleep

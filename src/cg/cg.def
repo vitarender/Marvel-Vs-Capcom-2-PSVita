@@ -1,0 +1,82 @@
+# CoreGraphics.framework imports (cg/cg.c).
+
+C CGColorSpace   NSObject
+C CGImage        NSObject
+C CGContext      NSObject
+C CGDataProvider NSObject
+
+M CGContext     -dealloc        v -   cg_m_context_dealloc
+M CGContext     -description    @ -   cg_m_context_description
+M CGImage       -description    @ -   cg_m_image_description
+M CGColorSpace  -description    @ -   cg_m_space_description
+
+# ---- data ----
+D _CGRectZero    16   0 0 0 0
+
+# ---- CGAffineTransform ----
+F _CGAffineTransformMakeRotation   T f       hle_CGAffineTransformMakeRotation
+F _CGAffineTransformRotate         T Tf      hle_CGAffineTransformRotate
+F _CGAffineTransformScale          T Tff     hle_CGAffineTransformScale
+
+# ---- CGRect ----
+F _CGRectContainsPoint             c RP      hle_CGRectContainsPoint
+F _CGRectGetHeight                 f R       hle_CGRectGetHeight
+F _CGRectGetMinX                   f R       hle_CGRectGetMinX
+F _CGRectGetMinY                   f R       hle_CGRectGetMinY
+F _CGRectGetWidth                  f R       hle_CGRectGetWidth
+F _CGRectInset                     R Rff     hle_CGRectInset
+F _CGRectIntersection              R RR      hle_CGRectIntersection
+F _CGRectIntersectsRect            c RR      hle_CGRectIntersectsRect
+F _CGRectIsNull                    c R       hle_CGRectIsNull
+F _CGRectOffset                    R Rff     hle_CGRectOffset
+
+# ---- color spaces, images, bitmap contexts ----
+F _CGColorSpaceCreateDeviceGray    @ -       hle_CGColorSpaceCreateDeviceGray
+F _CGColorSpaceCreateDeviceRGB     @ -       hle_CGColorSpaceCreateDeviceRGB
+F _CGColorSpaceRelease             v @       hle_CGColorSpaceRelease
+F _CGImageGetHeight                L @       hle_CGImageGetHeight
+F _CGImageGetWidth                 L @       hle_CGImageGetWidth
+F _CGBitmapContextCreate           @ pLLLL@I hle_CGBitmapContextCreate
+F _CGContextRelease                v @       hle_CGContextRelease
+
+# ---- graphics state ----
+F _CGContextSaveGState             v @       hle_CGContextSaveGState
+F _CGContextRestoreGState          v @       hle_CGContextRestoreGState
+F _CGContextTranslateCTM           v @ff     hle_CGContextTranslateCTM
+F _CGContextScaleCTM               v @ff     hle_CGContextScaleCTM
+F _CGContextSetBlendMode           v @i      hle_CGContextSetBlendMode
+F _CGContextSetLineWidth           v @f      hle_CGContextSetLineWidth
+
+# ---- colors ----
+F _CGContextSetFillColor           v @p      hle_CGContextSetFillColor
+F _CGContextSetGrayFillColor       v @ff     hle_CGContextSetGrayFillColor
+F _CGContextSetRGBStrokeColor      v @ffff   hle_CGContextSetRGBStrokeColor
+F _CGContextSetStrokeColor         v @p      hle_CGContextSetStrokeColor
+F _CGContextSetStrokeColorSpace    v @@      hle_CGContextSetStrokeColorSpace
+
+# ---- paths and drawing ----
+F _CGContextBeginPath              v @       hle_CGContextBeginPath
+F _CGContextMoveToPoint            v @ff     hle_CGContextMoveToPoint
+F _CGContextAddLineToPoint         v @ff     hle_CGContextAddLineToPoint
+F _CGContextAddRect                v @R      hle_CGContextAddRect
+F _CGContextAddArcToPoint          v @fffff  hle_CGContextAddArcToPoint
+F _CGContextClosePath              v @       hle_CGContextClosePath
+F _CGContextFillPath               v @       hle_CGContextFillPath
+F _CGContextStrokePath             v @       hle_CGContextStrokePath
+F _CGContextStrokeLineSegments     v @pL     hle_CGContextStrokeLineSegments
+F _CGContextFillRect               v @R      hle_CGContextFillRect
+F _CGContextClearRect              v @R      hle_CGContextClearRect
+F _CGContextDrawImage              v @R@     hle_CGContextDrawImage
+
+# ---- Foundation geometry helpers ----
+F _NSStringFromCGRect              @ R       hle_NSStringFromCGRect
+
+# ---- MarvelCap2Us: PNG files through CGDataProvider ----
+M CGDataProvider -dealloc          v -       cg_m_provider_dealloc
+F _CGAffineTransformTranslate      T Tff     hle_CGAffineTransformTranslate
+F _CGDataProviderCreateWithURL     @ @       hle_CGDataProviderCreateWithURL
+F _CGDataProviderRelease           v @       hle_CGDataProviderRelease
+F _CGImageCreateWithPNGDataProvider  @ @pci  hle_CGImageCreateWithPNGDataProvider
+F _CGImageGetAlphaInfo             I @       hle_CGImageGetAlphaInfo
+F _CGImageGetColorSpace            @ @       hle_CGImageGetColorSpace
+F _CGImageRelease                  v @       hle_CGImageRelease

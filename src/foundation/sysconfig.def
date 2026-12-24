@@ -1,0 +1,11 @@
+# SystemConfiguration.framework imports (foundation/sysconfig.c).
+
+C __SCNetworkReachability   NSObject
+M __SCNetworkReachability -description   @ -   reach_m_description
+
+F _SCNetworkReachabilityCreateWithAddress         @  pp    hle_SCNetworkReachabilityCreateWithAddress
+F _SCNetworkReachabilityCreateWithName            @  pp    hle_SCNetworkReachabilityCreateWithName
+F _SCNetworkReachabilityGetFlags                  C  @p    hle_SCNetworkReachabilityGetFlags
+F _SCNetworkReachabilitySetCallback               C  @pp   hle_SCNetworkReachabilitySetCallback
+F _SCNetworkReachabilityScheduleWithRunLoop       C  @@@   hle_SCNetworkReachabilityScheduleWithRunLoop
+F _SCNetworkReachabilityUnscheduleFromRunLoop     C  @@@   hle_SCNetworkReachabilityUnscheduleFromRunLoop

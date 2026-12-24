@@ -1,0 +1,21 @@
+# Build outputs & binaries (never commit commercial game data or build artifacts)
+build/
+build-*/
+gen/
+*.vpk
+*.velf
+*.elf
+*.self
+*.bin
+*.ipa
+*.o
+*.obj
+*.a
+
+# Python & IDE caches
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
